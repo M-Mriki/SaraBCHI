@@ -1,0 +1,14 @@
+SITE CABINET DENTAIRE DR SARA BCHI - FES
+Déjà rempli : nom, adresse, téléphones, WhatsApp (06 03 71 05 93), horaires,
+services, Instagram, Facebook, lien Google (carte + avis), note 5/5 (30 avis).
+
+Il reste à faire :
+1. Remplacez https://www.votre-domaine.ma/ (index.html, robots.txt, sitemap.xml).
+2. Remplacez les photos d'illustration (Unsplash) par les vraies photos du
+   cabinet (.webp, ~1600px) dans images/. Ajoutez images/og-cover.jpg (1200x630).
+3. Facultatif : collez de vrais avis Google dans la section Avis
+   (un modèle est en commentaire dans index.html).
+4. Vérifiez que le 06 03 71 05 93 est bien sur WhatsApp ; sinon changez-le
+   dans index.html et js/main.js (CONFIG.whatsapp).
+5. Mettez en ligne puis ajoutez le site dans Google Search Console et sur
+   la fiche Google Business Profile.
